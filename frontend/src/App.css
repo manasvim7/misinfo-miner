@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #14181f;
+  color: #edeae0;
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #f6f3ea;
+}
+
+.header p {
+  color: #9099a8;
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+.input-card {
+  background: #1c212b;
+  border: 1px solid #2a3140;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.input-card label {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c9a227;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+.input-card label:first-child {
+  margin-top: 0;
+}
+
+.input-card input,
+.input-card textarea {
+  width: 100%;
+  background: #14181f;
+  border: 1px solid #2a3140;
+  border-radius: 6px;
+  padding: 12px 14px;
+  color: #edeae0;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+.input-card textarea {
+  min-height: 160px;
+  line-height: 1.5;
+}
+
+.input-card input:focus,
+.input-card textarea:focus {
+  outline: none;
+  border-color: #c9a227;
+}
+
+.analyze-btn {
+  margin-top: 20px;
+  width: 100%;
+  background: #c9a227;
+  color: #14181f;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.analyze-btn:hover {
+  opacity: 0.9;
+}
+
+.analyze-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-box {
+  background: #3a1f1f;
+  border: 1px solid #6b3232;
+  color: #f0b8b8;
+  padding: 14px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.results {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.score-card {
+  background: #1c212b;
+  border: 1px solid #2a3140;
+  border-radius: 10px;
+  padding: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.score-number {
+  font-family: 'Courier New', monospace;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.score-number.high { color: #d97a5a; }
+.score-number.mid { color: #c9a227; }
+.score-number.low { color: #3f8f7a; }
+
+.score-sublabel {
+  color: #9099a8;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+}
+
+.confidence-label {
+  margin-top: 14px;
+  font-size: 1rem;
+  color: #edeae0;
+}
+
+.section {
+  background: #1c212b;
+  border: 1px solid #2a3140;
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-bottom: 16px;
+}
+
+.section h3 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c9a227;
+  margin-bottom: 14px;
+}
+
+.pattern-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pattern-chip {
+  background: #14181f;
+  border: 1px solid #2a3140;
+  border-radius: 20px;
+  padding: 7px 14px;
+  font-size: 0.85rem;
+  color: #d5d2c8;
+}
+
+.cluster-badge {
+  display: inline-block;
+  background: #14181f;
+  border: 1px solid #c9a227;
+  color: #c9a227;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cluster-stat {
+  color: #9099a8;
+  font-size: 0.85rem;
+}
+
+.ai-explanation {
+  line-height: 1.65;
+  color: #e0ddd2;
+  font-size: 0.95rem;
+}
+
+.disclaimer {
+  font-size: 0.8rem;
+  color: #7a8290;
+  line-height: 1.5;
+  border-left: 3px solid #c9a227;
+  padding-left: 14px;
+  margin-top: 8px;
+}
+
+.closest-article {
+  color: #d5d2c8;
+  font-size: 0.9rem;
+}
+
+.closest-article .sim {
+  color: #9099a8;
+  font-size: 0.8rem;
+}
+.example-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.example-btn {
+  background: transparent;
+  border: 1px solid #2a3140;
+  color: #9099a8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.example-btn:hover {
+  border-color: #c9a227;
+  color: #c9a227;
+}

@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.760852407261247,
+  "roc_auc": 0.8339064392183833,
+  "feature_weights": {
+    "exclamation_count": 0.9363199824414523,
+    "question_count": 0.4502263544963342,
+    "caps_ratio": 1.2535777464518285,
+    "emotional_word_hits": 0.46927068071226424,
+    "superlative_hits": -0.07792824401082152,
+    "source_marker_hits": -0.05071894300077089,
+    "hedge_word_hits": -0.1753168317951259,
+    "quote_count": -1.5112604354013615,
+    "avg_sentence_length": 0.44046213226215786,
+    "title_length": 0.1801201275790113,
+    "title_has_emotional_word": 0.04722672436526042,
+    "word_count": -0.5447702102981811
+  }
+}

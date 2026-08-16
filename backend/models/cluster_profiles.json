@@ -1,0 +1,74 @@
+{
+  "0": {
+    "name": "Neutral / Mixed Signal",
+    "fake_share_in_training_data": 0.629,
+    "avg_features": {
+      "exclamation_count": 10.29,
+      "question_count": 19.468,
+      "caps_ratio": 0.009,
+      "emotional_word_hits": 12.371,
+      "superlative_hits": 4.952,
+      "source_marker_hits": 3.5,
+      "hedge_word_hits": 20.742,
+      "quote_count": 11.806,
+      "avg_sentence_length": 43.06,
+      "title_length": 10.726,
+      "title_has_emotional_word": 0.016,
+      "word_count": 5639.081
+    }
+  },
+  "1": {
+    "name": "Neutral / Mixed Signal",
+    "fake_share_in_training_data": 0.545,
+    "avg_features": {
+      "exclamation_count": 0.406,
+      "question_count": 0.918,
+      "caps_ratio": 0.012,
+      "emotional_word_hits": 0.766,
+      "superlative_hits": 0.316,
+      "source_marker_hits": 0.409,
+      "hedge_word_hits": 1.66,
+      "quote_count": 1.596,
+      "avg_sentence_length": 24.384,
+      "title_length": 10.358,
+      "title_has_emotional_word": 0.0,
+      "word_count": 494.74
+    }
+  },
+  "2": {
+    "name": "Emotional / Unsourced",
+    "fake_share_in_training_data": 0.708,
+    "avg_features": {
+      "exclamation_count": 0.699,
+      "question_count": 1.795,
+      "caps_ratio": 0.017,
+      "emotional_word_hits": 5.443,
+      "superlative_hits": 0.577,
+      "source_marker_hits": 0.777,
+      "hedge_word_hits": 2.533,
+      "quote_count": 2.217,
+      "avg_sentence_length": 24.218,
+      "title_length": 11.702,
+      "title_has_emotional_word": 0.997,
+      "word_count": 744.244
+    }
+  },
+  "3": {
+    "name": "Neutral / Mixed Signal",
+    "fake_share_in_training_data": 0.33,
+    "avg_features": {
+      "exclamation_count": 0.57,
+      "question_count": 2.774,
+      "caps_ratio": 0.006,
+      "emotional_word_hits": 2.717,
+      "superlative_hits": 1.266,
+      "source_marker_hits": 2.122,
+      "hedge_word_hits": 6.507,
+      "quote_count": 6.926,
+      "avg_sentence_length": 23.492,
+      "title_length": 10.679,
+      "title_has_emotional_word": 0.001,
+      "word_count": 1403.241
+    }
+  }
+}
